@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fight for the Right to Vote</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <p class="museum-label">THE AMERICAN HISTORY COLLECTION</p>
+    <h1>The Fight for the Right to Vote</h1>
+    <p class="subtitle">The Women's Suffrage Movement · 1848–1920</p>
+</header>
+
+<main>
+
+    <section class="intro">
+        <p class="eyebrow">A NATION IN TRANSFORMATION</p>
+        <h2>Who deserves a voice?</h2>
+        <p>
+            For generations, American women fought for the right
+            to participate in democracy. Through conventions,
+            protests, publications, and political organizing,
+            suffragists challenged the laws that excluded them.
+        </p>
+        <button onclick="beginExhibit()">Explore the Exhibition →</button>
+    </section>
+
+    <section id="exhibit" class="hidden">
+
+        <p class="eyebrow">EXHIBITION TIMELINE</p>
+        <h2>A Movement Through Time</h2>
+
+        <div id="timeline"></div>
+
+        <div class="artifact">
+            <p class="eyebrow">HISTORICAL RECORD</p>
+            <h2 id="event-title">Select an event</h2>
+            <p id="event-date"></p>
+            <p id="event-description">
+                Select a year above to explore its history.
+            </p>
+            <p id="event-significance"></p>
+        </div>
+
+        <div class="challenge">
+            <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+            <h2>Exhibit Challenge</h2>
+            <p id="question">Ready to test your knowledge?</p>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <button id="next-question" class="hidden"
+                onclick="nextQuestion()">Next Question →</button>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>AN EDUCATIONAL HISTORICAL EXHIBITION</p>
+    <p>Dedicated to the history of women's suffrage in America.</p>
+</footer>
+
+</body>
+</html>
