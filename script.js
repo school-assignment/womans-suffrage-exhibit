@@ -157,10 +157,21 @@ function checkAnswer(selected) {
 
     const buttons = document.querySelectorAll("#answers button");
 
-    buttons.forEach(button => button.disabled = true);
+    buttons.forEach((button, index) => {
+        button.disabled = true;
+
+        if (index === question.correct) {
+            button.classList.add("correct");
+        }
+
+        if (index === selected && selected !== question.correct) {
+            button.classList.add("wrong");
+        }
+    });
 
     if (selected === question.correct) {
         score++;
+
         document.getElementById("feedback").textContent =
             "Correct! " + question.explanation;
     } else {

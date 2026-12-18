@@ -138,3 +138,152 @@ footer {
     font-size: 12px;
     letter-spacing: 1px;
 }
+/* Museum photograph */
+
+.hero-photo {
+    margin: 40px auto;
+    max-width: 700px;
+    animation: fadeIn 1.5s ease;
+}
+
+.hero-photo img {
+    width: 100%;
+    border: 8px solid #f5eedf;
+    box-shadow: 0 8px 25px #00000030;
+    filter: sepia(20%);
+}
+
+figcaption {
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 12px;
+    color: #71634e;
+}
+
+/* Smooth entrance animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.intro {
+    animation: fadeIn 1.2s ease;
+}
+
+.artifact {
+    animation: fadeIn 0.8s ease;
+}
+
+.challenge {
+    animation: fadeIn 1s ease;
+}
+
+.timeline-button {
+    transition: all 0.3s ease;
+}
+
+.timeline-button:hover {
+    transform: translateY(-4px);
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better button interactions */
+button {
+    border-radius: 3px;
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+button:hover {
+    box-shadow: 0 5px 15px #00000025;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:focus-visible {
+    outline: 3px solid #c4a568;
+    outline-offset: 4px;
+}
+
+/* Timeline animations */
+.timeline-button {
+    position: relative;
+    overflow: hidden;
+}
+
+.timeline-button.active {
+    box-shadow: 0 4px 12px #00000025;
+}
+
+/* Historical artifact transitions */
+.artifact {
+    transition: box-shadow 0.3s ease;
+}
+
+.artifact:hover {
+    box-shadow: 0 12px 28px #00000020;
+}
+
+/* Quiz answer feedback */
+#answers button.correct {
+    background: #526b48;
+    border-color: #a8c697;
+    animation: answerPop 0.35s ease;
+}
+
+#answers button.wrong {
+    background: #874b43;
+    border-color: #d69b8f;
+    animation: answerPop 0.35s ease;
+}
+
+@keyframes answerPop {
+    0% {
+        transform: scale(0.94);
+    }
+    60% {
+        transform: scale(1.04);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Smooth quiz feedback */
+#feedback {
+    animation: fadeIn 0.5s ease;
+}
+
+/* Image hover effect */
+.hero-photo img {
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.hero-photo img:hover {
+    transform: scale(1.02);
+    filter: sepia(0%);
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
